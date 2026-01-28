@@ -1,33 +1,40 @@
 
 import { PortfolioItem } from './types';
 
+import corne from './assets/kaa3boghzal.jpeg';
+import chebakkia from './assets/Chebakia-22.webp';
+import briwates from './assets/briwates.jpg';
+import ghriba from './assets/behla.jpeg';
+import tagine from './assets/tagine.jpg';
+import bastilla from './assets/bastilla.jpg';
+
 export const MOROCCAN_PASTRY: PortfolioItem[] = [
   {
     id: 'mp1',
     title: 'Cornes de Gazelle Royale',
     description: 'Masterfully shaped crescents filled with almond paste, orange blossom water, and a whisper of Moroccan cinnamon.',
-    imageUrl: './assets/kaa3boghzal.jpeg',
+    imageUrl: corne,
     category: 'moroccan-pastry'
   },
   {
     id: 'mp2',
     title: 'Heritage Chebakia',
     description: 'Hand-folded flower pastries, fried to a crisp and glazed in organic honey, toasted sesame, and saffron.',
-    imageUrl: './assets/Chebakia-22.webp',
+    imageUrl: chebakkia,
     category: 'moroccan-pastry'
   },
   {
     id: 'mp3',
     title: 'Almond & Honey Briouates',
     description: 'Architectural phyllo triangles bursting with toasted almonds, honey, and a hint of mastic.',
-    imageUrl: './assets/briwates.jpg',
+    imageUrl: briwates,
     category: 'moroccan-pastry'
   },
   {
     id: 'mp4',
     title: 'Artisanal Ghriba',
     description: 'Traditional cracked shortbread with walnut and sesame, celebrating the textures of old Casablanca.',
-    imageUrl: './assets/behla.jpeg',
+    imageUrl: ghriba,
     category: 'moroccan-pastry'
   }
 ];
@@ -37,14 +44,14 @@ export const MOROCCAN_CUISINE: PortfolioItem[] = [
     id: 'mc1',
     title: 'Imperial Lamb Tagine',
     description: 'Braised Atlas lamb with caramelized prunes, golden almonds, and a velvet reduction of saffron and ginger.',
-    imageUrl: './assets/tagine.jpg',
+    imageUrl: tagine,
     category: 'moroccan-cuisine'
   },
   {
     id: 'mc2',
     title: 'Seafood Bastilla',
     description: 'A grand celebration of the Atlantic: crispy Warqa pastry layered with spiced monkfish, tiger shrimp, and herbs.',
-    imageUrl: './assets/bastilla.jpg',
+    imageUrl: bastilla,
     category: 'moroccan-cuisine'
   },
   // {

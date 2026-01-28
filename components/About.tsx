@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-
+import ilham from "../assets/ilham.jpeg";
 const About: React.FC = () => {
   const certs = [
     "Professional Chef Diploma (CEG)",
@@ -24,7 +24,7 @@ const About: React.FC = () => {
         >
           <div className="relative z-10 aspect-[4/5] border border-gold-400/20 p-4 sm:p-6 bg-luxury-black/40 backdrop-blur-sm shadow-2xl">
             <img 
-              src="../assets/ilham.jpeg"
+              src={ilham}
               alt="Ilham Elammari in her culinary studio" 
               className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 rounded-sm"
             />
